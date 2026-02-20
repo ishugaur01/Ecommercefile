@@ -1,0 +1,6 @@
+.container { font-family: sans-serif; max-width: 1000px; margin: 0 auto; }
+.navbar { display: flex; justify-content: space-between; background: #222; color: #fff; padding: 15px; }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 20px; }
+.card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; text-align: center; }
+.btn { background: #ff4757; color: white; border: none; padding: 8px 15px; cursor: pointer; border-radius: 4px; }
+.cart-section { background: #f9f9f9; padding: 20px; margin-top: 20px; border-radius: 8px; }
